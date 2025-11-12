@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* body{
+    background-image: url(../img/img_5terre.jpg);
+    display:flex;
+} */
+
+.cabecalho {
+    display: flex;
+    background-color: orange;
+    height: 90px;
+    color: aliceblue;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h1 {
+    align-items: center;
+    text-align: center;
+}
+
+.Imagens {
+    padding-top: 50%;
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    padding: 0.5rem;
+    max-width: 1000px;
+    margin-top: 800px;
+    padding-right: 400px;
+}
+
+.card {
+    background: rgb(188, 188, 188);
+    border-radius: 5px;
+    padding: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.blur {
+    filter: blur(5px);
+}
+
+.brightness {
+    filter: brightness(0%);
+}
+
+.contrast {
+    filter: contrast(0);
+}
+
+.shadow {
+    filter: drop-shadow(3px 3px 3px #000);
+}
+
+.grayscale {
+    filter: grayscale(100%);
+}
+
+.invert {
+    filter: invert(100%);
+}
+
+.mix{
+    mix-blend-mode: screen;
+
+}
+
+.mask1{
+    clip-path: circle();
+    width: 200px;
+   
+}
+.mash1{
+    width: 100%;
+}
+
+.texto-imagem{
+    font-weight: 900;
+    font-size: 6rem;
+    text-transform: uppercase;
+    background-image: url(../img/img2.jpg);
+    background-clip: text;
+    -webkit-background-clip: text;
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+
+}
+
+.fundo-vidro{
+    backdrop-filter: blur(6px);
+    width: 300px;
+    height: 300px;
+    background-color:transparent rgb(158, 222, 222);
+    
+}
